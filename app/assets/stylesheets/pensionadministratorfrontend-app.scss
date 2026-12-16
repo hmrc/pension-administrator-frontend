@@ -1,9 +1,7 @@
 $govuk-assets-path: "/register-as-pension-scheme-administrator/assets/lib/govuk-frontend/dist/govuk/assets/";
 $hmrc-assets-path: "/register-as-pension-scheme-administrator/assets/lib/hmrc-frontend/hmrc/assets";
 
-@import "lib/govuk-frontend/dist/govuk/base";
 @import 'location-autocomplete.min';
-@import "lib/hmrc-frontend/hmrc/components/timeout-dialog/_timeout-dialog.scss";
 
 .autocomplete__wrapper ul, .autocomplete__wrapper li {
   font-family: "nta",Arial,sans-serif;
